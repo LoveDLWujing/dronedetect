@@ -1,5 +1,6 @@
 # dronedetect
 
+'''python
 # Copyright 2012 Tom SF Haines
 
 # This program is free software: you can redistribute it and/or modify
@@ -202,3 +203,5 @@ class BackSubDP:
             return component[..., 0].reshape(
                 -1,
             )
+
+'''
